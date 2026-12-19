@@ -6,6 +6,8 @@ image_gen/.env
 
 .claude/
 
+ToAnalyze/
+
 # Assignment example solutions (instructor reference only)
 Assignments_Explainers
 Assignments/**/.instructor/
