@@ -83,7 +83,6 @@ This notebook demonstrates how objectives and constraints shape recommendations.
 
 ### Option 2: Google Colab
 1. Click the "Open in Google Colab" link above each notebook
-2. Alternatively, upload the notebook file directly to Google Colab
 
 ### Option 3: Direct Upload to Colab
 1. Go to [Google Colab](https://colab.research.google.com/)
