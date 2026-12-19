@@ -133,3 +133,10 @@ This notebook explores when "good enough" solutions are preferable to optimal on
 
 ---
 
+## Technical Requirements
+
+The notebooks use `pandas`, `numpy` and `matplotlib`, plus:
+- `pulp` - linear programming (Notebooks 1, 2, 3, 5 and 6)
+- `scipy` - optimization (Notebook 4)
+
+Each notebook installs what it needs in its first code cell (`%pip install ...`), so run the cells in order, starting at the top. This works in both Google Colab and a local Jupyter environment.
