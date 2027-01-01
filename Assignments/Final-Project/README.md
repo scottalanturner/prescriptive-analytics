@@ -106,17 +106,17 @@ This is the section that determines whether your analysis gets adopted or ignore
 
 ### Deliverable 1: Jupyter Notebook
 
-Your complete analysis covering all seven sections. Submitted via GitHub.
+Your complete analysis covering all seven sections. Put it in a folder named `final-project` in your [homework repository](../00GitHubSetup/#for-every-assignment-after-this), as `notebook.ipynb`, and submit the **folder** link in Canvas.
 
 - All cells run top-to-bottom without errors (restart and run all before submitting)
 - All sections completed — no bare `[TODO]` markers remaining
 - Writing is professional and manager-ready throughout
 - Notebook includes at least one visualization (model output, sensitivity chart, or time dimension chart) with a clear title and labeled axes
-- GitHub repository is accessible and includes a short README with your name and a one-line description of your decision problem
+- The folder link opens in a private window, and the folder has a filled-in README with your name and your decision problem
 
 ### Deliverable 2: Presentation Slides (5–8 slides)
 
-Your slides tell the story to the VP. They are not a printout of your notebook. Submitted as PDF or PowerPoint via GitHub alongside the notebook.
+Your slides tell the story to the VP. They are not a printout of your notebook. Upload them to the same `final-project` folder as the notebook, as `slides.pdf` or `slides.pptx`.
 
 **Required slide content** (you may combine adjacent slides or add one optional slide, but stay within 8 total):
 

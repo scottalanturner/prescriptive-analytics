@@ -28,13 +28,14 @@ The [rubric](rubric.md) has the points.
 
 <!-- SUBMISSION: this section is the only place on this page with submission steps. -->
 
-1. Complete all TODO sections in the notebook
-2. Ensure all cells run without errors
-3. Submit your completed notebook via GitHub:
-   - Create a new repository (or use your existing class repository)
-   - Push your completed notebook to the repository
-   - Include a README.md file with your name and any notes
-4. Submit the GitHub repository link through the course submission system
+Use the homework repository you made in [Homework 0](../00GitHubSetup/). Don't create a new one.
+
+1. In Colab, choose **File > Download > Download .ipynb**, and rename the file to `notebook.ipynb`.
+2. In your `prescriptive-analytics-homework` repository, add a folder named `hw1-conference-travel` with a `README.md` in it. Use the [README starter](../00GitHubSetup/#readme-starter).
+3. Upload `notebook.ipynb` into that folder, and add a row for this assignment to your repository's front page.
+4. Open the folder in a private window to test the link, and then submit the **folder** link in Canvas.
+
+The full steps are in [For every assignment after this](../00GitHubSetup/#for-every-assignment-after-this).
 
 <!-- END SUBMISSION -->
 
