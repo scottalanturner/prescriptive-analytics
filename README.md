@@ -58,7 +58,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 3: Understanding Optimization](./Lesson03/)
+### [Lesson 3: Optimization Intuition for Managers](./Lesson03/)
 
 **Overview**: This lesson deepens your understanding of what optimization actually does and how to interpret optimization results.
 
