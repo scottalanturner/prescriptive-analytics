@@ -138,17 +138,17 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 8: Penalties and Goal Programming](./Lesson08/)
+### [Lesson 8: Logical Constraints and Advanced Integer Decision Models](./Lesson08/)
 
-**Overview**: This lesson explores how to handle multiple objectives and soft constraints using penalties and goal programming approaches.
+**Overview**: This lesson shows how real business policies become rules that a model must follow.
 
 **Topics Covered**:
-- Penalties in Practice
-- Goal Programming
-- Stakeholder Conflicts
-- Penalty Sensitivity
+- IF-THEN Policies
+- Indicator Variables
+- Either-Or, Mutually Exclusive, and Complementary Choices
+- Policy Conflicts and Infeasibility
 
-**Notebooks**: 6 notebooks covering penalties, goal programming, and multi-objective optimization.
+**Notebooks**: 6 notebooks covering logical constraints.
 
 [📚 Go to Lesson 8 →](./Lesson08/)
 
@@ -186,17 +186,17 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 11: Simulation and Risk Analysis](./Lesson11/)
+### [Lesson 11: AI-Enhanced Prescriptive Analytics and Simulation](./Lesson11/)
 
-**Overview**: This lesson combines optimization with simulation to test solutions under uncertainty and assess risk.
+**Overview**: This lesson tests decisions under uncertainty and looks at how AI fits into decision-making.
 
 **Topics Covered**:
-- Simulation as Risk Testing
-- Monte Carlo Methods
-- Robust vs Fragile Solutions
-- AI Assistance Validation
+- Monte Carlo Simulation
+- Optimize, Then Simulate
+- Machine Learning and Generative AI in the Workflow
+- Ethical Review of AI-Assisted Decisions
 
-**Notebooks**: 10 notebooks covering simulation, risk analysis, and AI validation.
+**Notebooks**: 5 notebooks covering simulation, AI and ethics.
 
 [📚 Go to Lesson 11 →](./Lesson11/)
 
@@ -220,6 +220,38 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
+### [Assignment 3: Logical Policy Mapping in Your Domain](./Assignments/03LogicalPolicyMapping/)
+
+**Overview**: Apply Lesson 8 to your own field: turn real policies into IF-THEN rules, classify them, and explain what happens when they conflict.
+
+[📋 Go to Assignment 3 →](./Assignments/03LogicalPolicyMapping/)
+
+---
+
+### [Assignment 4: Scheduling in Your Domain](./Assignments/04SchedulingInYourDomain/)
+
+**Overview**: Apply Lesson 9 to your own field: build a schedule, compare cost and service, and respond to a stakeholder change.
+
+[📋 Go to Assignment 4 →](./Assignments/04SchedulingInYourDomain/)
+
+---
+
+### [Midterm Project: Multi-Constraint Portfolio Allocation](./Assignments/Midterm-Project/)
+
+**Overview**: Solve a larger allocation problem in your own field and explain the recommendation to a manager.
+
+[📋 Go to Midterm Project →](./Assignments/Midterm-Project/)
+
+---
+
+### [Final Project: The Organizational Decision Playbook](./Assignments/Final-Project/)
+
+**Overview**: Apply the full course to a real decision problem and present your recommendation.
+
+[📋 Go to Final Project →](./Assignments/Final-Project/)
+
+---
+
 ## Getting Started
 
 1. **Prerequisites**: Basic familiarity with Python is helpful but not required. The notebooks are designed to be accessible to beginners. See [Lesson 1 README](./Lesson01/README.md) for detailed setup instructions.
@@ -237,8 +269,8 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 ## Course Materials
 
 - **Notebooks**: Interactive Jupyter notebooks with code examples and explanations
-- **Slides**: Presentation materials for each lesson
-- **Source Documents**: Design specifications and curriculum planning documents
+- **Assignments**: Instructions and templates for graded work
+- **Case Studies**: Readings on how organizations use prescriptive analytics
 
 ## How to Use This Repository
 
@@ -246,7 +278,6 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 2. Read the lesson's README for overview and learning objectives
 3. Open the notebooks (locally or in Google Colab)
 4. Work through the examples and exercises
-5. Review the slides for additional context
 
 ## Contributing
 

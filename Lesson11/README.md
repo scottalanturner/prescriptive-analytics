@@ -89,34 +89,3 @@ Use the same Colab URL pattern as other lessons: `main` branch on `scottalanturn
 **Key concepts:** Bias in training data, disparate impact, four-stage ethical audit (before / during / after / AI-specific), fairness constraints, constraint omission as an ethical choice, human accountability  
 **Packages:** numpy, matplotlib, pandas, pulp
 
----
-
-## Deduplication Notes
-
-The following topics are covered in earlier lessons and are deliberately excluded from Lesson 11 notebooks:
-
-- Sensitivity / what-if analysis → Lesson 5
-- Robust vs. fragile decisions as a standalone concept → Lesson 5
-- General model validation techniques → Lesson 5
-- Gantt charts → Lesson 9
-- Sankey diagrams → Lesson 6
-- Visualization types as a standalone topic → not repeated in Lesson 11
-
-Where Lesson 11 builds on prior material, the connection is noted explicitly in notebook introductions so students see continuity rather than repetition.
-
----
-
-## Files to Remove
-
-The following old notebooks are superseded and should be deleted:
-
-- `lesson11_concept01_simulation_as_risk_testing.ipynb`
-- `lesson11_concept02_deterministic_risks.ipynb`
-- `lesson11_concept03_monte_carlo_intuition.ipynb`
-- `lesson11_concept04_interpreting_simulation_outputs.ipynb`
-- `lesson11_concept05_optimization_plus_simulation.ipynb`
-- `lesson11_concept06_robust_vs_fragile_solutions.ipynb`
-- `lesson11_concept07_visualizing_plans_vs_histories.ipynb`
-- `lesson11_concept08_visualization_types.ipynb`
-- `lesson11_concept09_ai_assistance_validation.ipynb`
-- `lesson11_concept10_bias_in_ai_suggestions.ipynb`

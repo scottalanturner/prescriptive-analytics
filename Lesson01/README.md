@@ -29,7 +29,7 @@ By the end of this lesson, you will understand:
 
 ## Notebooks
 
-This lesson includes three interactive Jupyter notebooks. Each notebook is self-contained and includes extensive explanations, code examples, and visualizations.
+This lesson includes three practice notebooks. There is nothing to hand in. Each one ends with a **Your turn** section: predict a result, change one number, and check your answer.
 
 ### Notebook 1: Analytics Continuum
 **File**: `lesson01_concept01_analytics_continuum.ipynb`
@@ -48,10 +48,10 @@ This notebook demonstrates the three types of analytics using a retail store sce
 ### Notebook 2: Visualizing Tradeoffs
 **File**: `lesson01_concept02_visualizing_tradeoffs.ipynb`
 
-This notebook explores the fundamental concept of tradeoffs in decision-making. Using a budget allocation scenario, you'll learn:
+This notebook explores the fundamental concept of tradeoffs in decision-making. Using one weekly store budget, you'll learn:
 - What tradeoffs are and why they're unavoidable
 - How to visualize tradeoffs between competing objectives
-- How to find the optimal balance when resources are limited
+- How to choose an option once you say what matters most
 
 **Key Learning**: You cannot optimize everything simultaneously - you must make choices about what to prioritize.
 
@@ -91,8 +91,7 @@ This notebook demonstrates how objectives and constraints shape recommendations.
 
 ## Prerequisites
 
-- Basic familiarity with Python (variables, data types, basic operations)
-- No advanced Python knowledge required - the notebooks are designed for beginners
+- No programming experience is needed. You run the cells and change one number at a time
 - Understanding of basic business concepts (revenue, profit, cost)
 
 ## Technical Requirements

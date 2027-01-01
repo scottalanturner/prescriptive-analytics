@@ -46,7 +46,7 @@ Click the link below to open the assignment notebook directly in Google Colab:
 2. Navigate to `Assignments/01ConferenceTravelDecisionAnalysis/`
 3. Ensure you have the required packages installed:
    ```bash
-   pip install pulp pandas matplotlib
+   pip install "pulp<4" pandas matplotlib
    ```
 4. Open `assignment_template.ipynb` in Jupyter Notebook or JupyterLab
 5. The data files (`lodging_options.csv` and `flight_options.csv`) are included in this folder
