@@ -122,7 +122,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 7: Discrete and Integer Optimization](./Lesson07/)
+### [Lesson 7: Integer Decisions and Discrete Choices](./Lesson07/)
 
 **Overview**: This lesson explores discrete and integer optimization, where decisions must be whole numbers or come from discrete sets.
 
