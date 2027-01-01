@@ -154,7 +154,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 9: Scheduling and Time-Based Optimization](./Lesson09/)
+### [Lesson 9: Scheduling and Time-Based Decisions](./Lesson09/)
 
 **Overview**: This lesson focuses on scheduling problems, where time constraints, dependencies, and sequencing are critical.
 
