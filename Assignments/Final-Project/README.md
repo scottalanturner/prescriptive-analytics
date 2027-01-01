@@ -1,7 +1,7 @@
 # Final Project: The Organizational Decision Playbook
 
 **ISYS 320U Prescriptive Analytics — Final Project**
-**Presentation Date:** April 21 (last day of class)
+**Presentation Date:** the last day of class (see the course schedule)
 **Deliverables Due:** By 11:59 PM the night before presentations
 
 ---
@@ -11,6 +11,12 @@
 Your final project asks you to apply the full prescriptive analytics toolkit — everything from Lessons 1 through 10 — to a real decision problem in your own professional domain. You will build a working optimization model, test its assumptions, and present your findings to a fictional VP who will challenge you on your choices.
 
 You will turn in two deliverables: a Jupyter notebook containing your full analysis, and a 5–8 slide presentation deck. **The notebook and the slides are graded separately.** The notebook is the technical record. The slides are the story. Do not share your notebook during the presentation.
+
+## Start Here
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Assignments/Final-Project/assignment_template.ipynb)
+
+The notebook is an outline with all seven sections. Each one tells you what to do, why it matters, and what a good answer has in it, with an example you can open. It includes a small working model that you can change to fit your decision or replace with your own.
 
 ---
 
@@ -26,9 +32,9 @@ By completing this project, you will demonstrate that you can:
 
 - Distinguish a prescriptive problem from a descriptive or predictive one and articulate why optimization applies (Lesson 1)
 - Frame a business decision precisely: objectives, decision variables, constraints, and tradeoffs (Lesson 2)
-- Build and solve a linear and/or integer optimization model using PuLP (Lessons 3, 4, 8)
-- Connect model outputs to real-world implementation considerations (Lesson 5)
-- Test model assumptions through sensitivity analysis and identify critical parameters (Lesson 6)
+- Build and solve a linear and/or integer optimization model using PuLP (Lessons 3, 4, 7, 8)
+- Connect model outputs to real-world implementation considerations (Lessons 3 and 5)
+- Test model assumptions through sensitivity analysis and identify critical parameters (Lesson 5)
 - Incorporate a time dimension into your analysis (Lesson 9)
 - Identify where linear assumptions break down and explain the implications honestly (Lesson 10)
 
@@ -146,7 +152,7 @@ Your slides tell the story to the VP. They are not a printout of your notebook. 
 
 **What "briefing a VP" means in practice:** Avoid jargon. Never say "my objective function" — say "what the model is trying to minimize." Never say "binary variable" — say "a yes/no decision." The goal is for a non-technical person to fully understand what you recommend and why.
 
-**Peer engagement — Blackboard discussion.** A class discussion thread will be open during presentations. After each presenter finishes and before the next begins, you have 2 minutes to post a reply to the thread with two things: (1) the presenter's recommendation in one sentence, and (2) one question or pushback you would raise. Do this for every classmate. This is graded on completion and counts toward your presentation score — see the rubric.
+**Peer engagement: class discussion.** A class discussion thread will be open during presentations. After each presenter finishes and before the next begins, you have 2 minutes to post a reply to the thread with two things: (1) the presenter's recommendation in one sentence, and (2) one question or pushback you would raise. Do this for every classmate. This is graded on completion and counts toward your presentation score — see the rubric.
 
 ---
 
