@@ -1,161 +1,93 @@
-# Lesson 4: Parameters and Data Quality
-
-Welcome to Lesson 4 of Prescriptive Analytics! This lesson focuses on understanding parameters, their sources, and how data quality impacts optimization results.
+# Lesson 4: Linear Optimization Fundamentals and Parameter Risk
 
 ## Learning Objectives
 
-By the end of this lesson, you will understand:
+By the end of this lesson, you will be able to:
 
-- **Parameters as Settings**: How parameters configure optimization models
-- **Historical Data vs Reality**: Why past data may not reflect future conditions
-- **Forecast Uncertainty Cascades**: How uncertainty compounds through models
-- **Parameter Sensitivity**: How sensitive solutions are to parameter changes
-- **Deterministic Optimism**: Why deterministic models can be overly optimistic
-- **Averages Hide Variation**: How using averages can mask important variation
-- **Data Quality Impact**: How data quality affects solution quality
-- **Parameter Source Tracking**: The importance of tracking where parameters come from
+- Explain what makes a model linear
+- Treat parameters as settings, and ask where they came from
+- Explain how a forecast error spreads through a plan
+- Show how an average can hide a problem
+- Check data, and write down your assumptions
 
-## Core Concepts
+## The main ideas
 
-### 1. Parameters as Settings
-- Parameters configure how models behave
-- Understanding parameters helps you control model behavior
-- Parameters come from various sources with different levels of uncertainty
+| You can now | What we learned |
+| --- | --- |
+| Explain what makes a model linear | Relationships are proportional and additive: straight lines |
+| Treat parameters as settings | Wrong inputs lead to wrong recommendations. Ask for the source |
+| Follow a forecast error | It spreads to every decision that uses the number |
+| See what an average hides | Averages hide variation that can make a plan fail |
+| Check data and assumptions | Right, complete, recent, like us? Then write it down |
 
-### 2. Historical Data vs Reality
-- Historical data describes the past, not necessarily the future
-- Conditions change, making historical patterns unreliable
-- Models based on historical data assume patterns will continue
+## Practice notebooks
 
-### 3. Forecast Uncertainty Cascades
-- Uncertainty in inputs propagates through models
-- Small uncertainties can compound into large solution variations
-- Understanding uncertainty helps assess solution reliability
+This lesson has eight practice notebooks. There is nothing to hand in. Each one ends with a **Your turn** section: predict a result, change one number, and check your answer.
 
-### 4. Parameter Sensitivity
-- Solutions may be very sensitive to some parameters
-- Small parameter changes can cause large solution changes
-- Identifying sensitive parameters helps focus data collection efforts
+### 1. Linear Models: Proportional and Additive
 
-### 5. Deterministic Optimism
-- Deterministic models assume perfect information
-- This can lead to overly optimistic solutions
-- Reality includes uncertainty that deterministic models ignore
+- Linear means proportional and additive.
+- On a graph, linear relationships are straight lines.
+- Maximizing and minimizing use the same process with a different objective.
 
-### 6. Averages Hide Variation
-- Using average values ignores important variation
-- Variation can significantly impact solution quality
-- Understanding variation helps assess solution robustness
+[📓 Open in Jupyter](./lesson04_concept00_linear_programming_fundamentals.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson04/lesson04_concept00_linear_programming_fundamentals.ipynb)
 
-### 7. Data Quality Impact
-- Poor data quality leads to poor solutions
-- Garbage in, garbage out applies to optimization
-- Investing in data quality improves solution quality
+### 2. Parameters: The Settings on a Model
 
-### 8. Parameter Source Tracking
-- Knowing where parameters come from helps assess reliability
-- Different sources have different levels of confidence
-- Tracking sources enables better uncertainty management
-
-## Notebooks
-
-This lesson includes eight interactive Jupyter notebooks. Each notebook is self-contained and includes extensive explanations, code examples, and visualizations.
-
-### Notebook 1: Parameters as Settings
-**File**: `lesson04_concept01_parameters_as_settings.ipynb`
-
-This notebook demonstrates how parameters configure optimization models. You'll learn:
-- What parameters are and how they work
-- How parameters control model behavior
-- How to identify and understand key parameters
-
-**Key Learning**: Parameters are settings that configure how models behave. Understanding parameters helps you control and interpret model results.
+- Parameters are adjustable settings that affect recommendations.
+- Wrong inputs lead to wrong recommendations, even when the math is right.
+- Always ask where a parameter came from.
 
 [📓 Open in Jupyter](./lesson04_concept01_parameters_as_settings.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson04/lesson04_concept01_parameters_as_settings.ipynb)
 
----
+### 3. When the Past Stops Being a Guide
 
-### Notebook 2: Historical Data vs Reality
-**File**: `lesson04_concept02_historical_data_vs_reality.ipynb`
-
-This notebook explores why historical data may not reflect future conditions. You'll see:
-- How historical patterns may not continue
-- Why conditions change over time
-- How to assess whether historical data is relevant
-
-**Key Learning**: Historical data describes the past, not necessarily the future. Models based on historical data assume patterns will continue, which may not be true.
+- Historical data shows what happened. It doesn't promise it will happen again.
+- Ask what has changed since the data was collected.
+- Knowing why a pattern changed helps you choose which data to use.
 
 [📓 Open in Jupyter](./lesson04_concept02_historical_data_vs_reality.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson04/lesson04_concept02_historical_data_vs_reality.ipynb)
 
----
+### 4. How a Forecast Error Spreads
 
-### Notebook 3: Forecast Uncertainty Cascades
-**File**: `lesson04_concept03_forecast_uncertainty_cascades.ipynb`
-
-This notebook demonstrates how uncertainty propagates through models. You'll learn:
-- How uncertainty in inputs affects outputs
-- How small uncertainties can compound
-- How to assess the impact of uncertainty
-
-**Key Learning**: Uncertainty in inputs propagates through models. Small uncertainties can compound into large solution variations, affecting solution reliability.
+- Forecast errors pass through the model and become recommendation errors.
+- Every decision that uses the number inherits the mistake.
+- Ask for a range, not just one number.
 
 [📓 Open in Jupyter](./lesson04_concept03_forecast_uncertainty_cascades.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson04/lesson04_concept03_forecast_uncertainty_cascades.ipynb)
 
----
+### 5. Which Number Should You Check First?
 
-### Notebook 4: Parameter Sensitivity
-**File**: `lesson04_concept04_parameter_sensitivity.ipynb`
-
-This notebook explores how sensitive solutions are to parameter changes. You'll see:
-- Which parameters have the most impact on solutions
-- How to identify sensitive parameters
-- How sensitivity analysis helps focus data collection
-
-**Key Learning**: Solutions may be very sensitive to some parameters. Identifying sensitive parameters helps focus data collection and uncertainty management efforts.
+- Check the inputs that are both uncertain and able to move the answer.
+- A quick measurement can remove a lot of doubt.
+- Lesson 5 shows more ways to test a model's numbers.
 
 [📓 Open in Jupyter](./lesson04_concept04_parameter_sensitivity.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson04/lesson04_concept04_parameter_sensitivity.ipynb)
 
----
+### 6. Planning on a Perfect Day
 
-### Notebook 5: Deterministic Optimism
-**File**: `lesson04_concept05_deterministic_optimism.ipynb`
-
-This notebook examines why deterministic models can be overly optimistic. You'll learn:
-- How deterministic models assume perfect information
-- Why this leads to optimistic solutions
-- How reality differs from deterministic assumptions
-
-**Key Learning**: Deterministic models assume perfect information, which can lead to overly optimistic solutions. Reality includes uncertainty that deterministic models ignore.
+- A plan built on best-case numbers looks great and fails often.
+- Optimal doesn't mean achievable.
+- Ask, "Is this number what usually happens, or what we hope happens?"
 
 [📓 Open in Jupyter](./lesson04_concept05_deterministic_optimism.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson04/lesson04_concept05_deterministic_optimism.ipynb)
 
----
+### 7. What an Average Hides
 
-### Notebook 6: Averages Hide Variation
-**File**: `lesson04_concept06_averages_hide_variation.ipynb`
-
-This notebook demonstrates how using averages can mask important variation. You'll see:
-- How averages summarize but hide detail
-- Why variation matters for solution quality
-- How to account for variation in models
-
-**Key Learning**: Using average values ignores important variation. Variation can significantly impact solution quality and robustness.
+- Averages hide variation, and variation can make a plan fail.
+- Look at the busiest and the slowest day before you trust an average.
+- A plan can change by day even when one average can't.
 
 [📓 Open in Jupyter](./lesson04_concept06_averages_hide_variation.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson04/lesson04_concept06_averages_hide_variation.ipynb)
 
----
+### 8. Bad Data, Bad Recommendation
 
-### Notebook 7: Data Quality Impact
-**File**: `lesson04_concept07_data_quality_impact.ipynb`
-
-This notebook explores how data quality affects solution quality. You'll learn:
-- How poor data leads to poor solutions
-- Why garbage in, garbage out applies to optimization
-- How to assess and improve data quality
-
-**Key Learning**: Poor data quality leads to poor solutions. Investing in data quality improves solution quality and reliability.
+- The model can't tell a typing mistake from a fact.
+- Draw a quick chart of your data before you use it.
+- Two mistakes can hide each other, so check again after each fix.
 
 [📓 Open in Jupyter](./lesson04_concept07_data_quality_impact.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson04/lesson04_concept07_data_quality_impact.ipynb)
 
----
+## Running the notebooks
 
+Open a notebook in Google Colab or Jupyter and run the cells in order, starting at the top. The first code cell installs anything it needs.

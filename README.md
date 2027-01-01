@@ -42,7 +42,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 2: Modeling Fundamentals](./Lesson02/)
+### [Lesson 2: Decision Framing and Business Reality](./Lesson02/)
 
 **Overview**: This lesson covers the fundamental distinctions and concepts needed to build effective prescriptive models.
 
@@ -58,7 +58,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 3: Understanding Optimization](./Lesson03/)
+### [Lesson 3: Optimization Intuition for Managers](./Lesson03/)
 
 **Overview**: This lesson deepens your understanding of what optimization actually does and how to interpret optimization results.
 
@@ -74,7 +74,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 4: Parameters and Data Quality](./Lesson04/)
+### [Lesson 4: Linear Optimization Fundamentals and Parameter Risk](./Lesson04/)
 
 **Overview**: This lesson focuses on understanding parameters, their sources, and how data quality impacts optimization results.
 
@@ -90,7 +90,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 5: Validation and Sensitivity Analysis](./Lesson05/)
+### [Lesson 5: Sensitivity, Validation, and the Manager's Smell Test](./Lesson05/)
 
 **Overview**: This lesson focuses on validating optimization solutions and understanding their sensitivity to assumptions and parameters.
 
@@ -106,7 +106,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 6: Network Optimization](./Lesson06/)
+### [Lesson 6: Network and Flow Decisions in Business](./Lesson06/)
 
 **Overview**: This lesson introduces network optimization, a powerful approach for modeling systems with flows, connections, and capacity constraints.
 
@@ -122,7 +122,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 7: Discrete and Integer Optimization](./Lesson07/)
+### [Lesson 7: Integer Decisions and Discrete Choices](./Lesson07/)
 
 **Overview**: This lesson explores discrete and integer optimization, where decisions must be whole numbers or come from discrete sets.
 
@@ -154,7 +154,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 9: Scheduling and Time-Based Optimization](./Lesson09/)
+### [Lesson 9: Scheduling and Time-Based Decisions](./Lesson09/)
 
 **Overview**: This lesson focuses on scheduling problems, where time constraints, dependencies, and sequencing are critical.
 
@@ -170,7 +170,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 10: Nonlinear Optimization](./Lesson10/)
+### [Lesson 10: Nonlinear Relationships and Diminishing Returns](./Lesson10/)
 
 **Overview**: This lesson introduces nonlinear optimization, where relationships between variables are not linear.
 

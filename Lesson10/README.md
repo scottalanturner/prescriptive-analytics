@@ -1,95 +1,69 @@
-# Lesson 10: Nonlinear Optimization
-
-Welcome to Lesson 10 of Prescriptive Analytics! This lesson introduces nonlinear optimization, where relationships between variables are not linear.
+# Lesson 10: Nonlinear Relationships and Diminishing Returns
 
 ## Learning Objectives
 
-By the end of this lesson, you will understand:
+By the end of this lesson, you will be able to:
 
-- **Linear vs Nonlinear**: The difference between linear and nonlinear relationships
-- **Diminishing Returns**: How nonlinear models capture diminishing returns and economies of scale
-- **Interpreting Nonlinear Models**: How to understand and validate nonlinear optimization results
-- **When to Use Nonlinear Models**: When nonlinear models are necessary versus when linear approximations suffice
+- Tell a straight-line relationship from a curved one
+- Find the point where spending more stops paying
+- Explain why more people can mean less work done
+- Spot a price that changes everything
+- Use a curved model without misreading it
 
-## Core Concepts
+## The main ideas
 
-### 1. Linear vs Nonlinear
-- **Linear**: Relationships are proportional (doubling input doubles output)
-- **Nonlinear**: Relationships are not proportional (diminishing returns, economies of scale)
-- Many real-world relationships are nonlinear
+| You can now | What we learned |
+| --- | --- |
+| Tell a line from a curve | Does the next one help as much as the first? |
+| Find where to stop | When the next dollar brings back less than a dollar |
+| Explain why more people can slow work | Coordination grows faster than the team |
+| Spot a threshold | A small change can unlock many buyers, once |
+| Use a curved model safely | Ask where you are, stay near the data, and explain it |
 
-### 2. Diminishing Returns
-- Nonlinear models capture diminishing returns
-- Additional effort yields decreasing marginal benefits
-- Understanding diminishing returns helps set realistic expectations
+## Practice notebooks
 
-### 3. Interpreting Nonlinear Models
-- Nonlinear solutions can be more complex to interpret
-- Local optima may exist (multiple good solutions)
-- Validation is critical for nonlinear models
+This lesson has five practice notebooks. There is nothing to hand in. Each one ends with a **Your turn** section: predict a result, change one number, and check your answer.
 
-### 4. When to Use Nonlinear Models
-- Nonlinear models are necessary when relationships are truly nonlinear
-- Linear approximations may suffice when nonlinearity is weak
-- Tradeoffs between model accuracy and complexity
+### 1. A Straight Line Promises Too Much
 
-## Notebooks
-
-This lesson includes four interactive Jupyter notebooks. Each notebook is self-contained and includes extensive explanations, code examples, and visualizations.
-
-### Notebook 1: Linear vs Nonlinear
-**File**: `lesson10_concept01_linear_vs_nonlinear.ipynb`
-
-This notebook introduces the difference between linear and nonlinear relationships. You'll learn:
-- What makes a relationship linear versus nonlinear
-- Examples of linear and nonlinear relationships
-- How to identify which type applies to your problem
-
-**Key Learning**: Linear relationships are proportional; nonlinear relationships are not. Many real-world relationships are nonlinear, requiring nonlinear models.
+- Linear means the same gain every time. Nonlinear means the gain changes.
+- A straight line can be right at first and very wrong later.
+- Ask, "Will the next one help as much as the first one?"
 
 [📓 Open in Jupyter](./lesson10_concept01_linear_vs_nonlinear.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson10/lesson10_concept01_linear_vs_nonlinear.ipynb)
 
----
+### 2. Where Should You Stop?
 
-### Notebook 2: Diminishing Returns
-**File**: `lesson10_concept02_diminishing_returns.ipynb`
-
-This notebook demonstrates how nonlinear models capture diminishing returns. You'll see:
-- How diminishing returns work
-- How nonlinear models represent diminishing returns
-- Why understanding diminishing returns matters
-
-**Key Learning**: Nonlinear models capture diminishing returns, where additional effort yields decreasing marginal benefits. Understanding this helps set realistic expectations.
+- Diminishing returns: each extra unit gives you less than the one before.
+- Stop when the next dollar brings back less than a dollar.
+- Judge the next dollar, not the average.
 
 [📓 Open in Jupyter](./lesson10_concept02_diminishing_returns.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson10/lesson10_concept02_diminishing_returns.ipynb)
 
----
+### 3. The Manager Who Put It All Online
 
-### Notebook 3: Interpreting Nonlinear Models
-**File**: `lesson10_concept03_interpreting_nonlinear_models.ipynb`
-
-This notebook demonstrates how to interpret nonlinear optimization results. You'll learn:
-- How nonlinear solutions differ from linear solutions
-- How to identify local optima
-- How to validate nonlinear solutions
-
-**Key Learning**: Nonlinear solutions can be more complex to interpret. Local optima may exist, and validation is critical for nonlinear models.
+- When a model splits the money, diminishing returns are already counted.
+- "More of what worked" can make things worse.
+- What's true on one part of a curve may not be true on another part.
 
 [📓 Open in Jupyter](./lesson10_concept03_interpreting_nonlinear_models.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson10/lesson10_concept03_interpreting_nonlinear_models.ipynb)
 
----
+### 4. Is a Straight Line Good Enough?
 
-### Notebook 4: When to Use Nonlinear Models
-**File**: `lesson10_concept04_when_to_use_nonlinear_models.ipynb`
-
-This notebook explores when nonlinear models are necessary. You'll see:
-- When nonlinear models are required
-- When linear approximations suffice
-- Tradeoffs between model accuracy and complexity
-
-**Key Learning**: Nonlinear models are necessary when relationships are truly nonlinear. Linear approximations may suffice when nonlinearity is weak, balancing accuracy and complexity.
+- Use a straight line when it's close enough and easy to explain.
+- Use a curve when the line would change the decision.
+- Adding people also adds coordination. Past a point, it slows the team down.
 
 [📓 Open in Jupyter](./lesson10_concept04_when_to_use_nonlinear_models.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson10/lesson10_concept04_when_to_use_nonlinear_models.ipynb)
 
----
+### 5. A Small Price Cut and a Big Jump
 
+- A threshold is a point where a small change makes a big difference.
+- Crossing it once doesn't mean the next cut will work too.
+- Look for the price where many people say, "Now I can."
+
+[📓 Open in Jupyter](./lesson10_concept05_price_thresholds.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson10/lesson10_concept05_price_thresholds.ipynb)
+
+## Running the notebooks
+
+Open a notebook in Google Colab or Jupyter and run the cells in order, starting at the top. The first code cell installs anything it needs.

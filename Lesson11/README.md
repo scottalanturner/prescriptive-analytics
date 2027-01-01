@@ -1,91 +1,77 @@
 # Lesson 11: AI-Enhanced Prescriptive Analytics and Simulation
 
-**Position in course:** Week 14 — final content lesson before project presentations  
-**Theme:** Extending prescriptive analytics with simulation, AI/ML pipelines, generative AI tools, and ethical responsibility
-
----
-
 ## Learning Objectives
 
-By the end of this lesson, students will be able to:
+By the end of this lesson, you will be able to:
 
-1. Use Monte Carlo simulation to test a decision against thousands of realistic scenarios and interpret the resulting outcome distribution
-2. Apply an optimize-then-simulate workflow to stress-test a recommended plan and compare candidate decisions by reliability, not just expected value
-3. Explain how ML predictions feed into prescriptive optimization models and identify where that pipeline can break down
-4. Use generative AI (LLMs) as a modeling partner for formulation, interpretation, and communication — with appropriate human validation at each step
-5. Apply a four-stage ethical audit framework to identify and address bias, constraint omission, and accountability gaps in AI-assisted decision systems
+- Use simulation to see how often a plan works
+- Find the best plan first, and then test it
+- Use a prediction without hiding how wrong it could be
+- Check the work of an AI tool before you trust it
+- Find the values and the bias inside a model
 
----
+## The main ideas
 
-## Notebooks
+| You can now | What we learned |
+| --- | --- |
+| See how often a plan works | Try it on thousands of days, with everything changing at once |
+| Find the plan, then test it | Optimize first, simulate second, and watch for linked risks |
+| Use a prediction safely | Pass along how far off it could be |
+| Check an AI tool | Compare each sentence with the model and the data |
+| Find values and bias | Look at the objective, the constraints and the data |
 
-One notebook per lesson section. Each teaches a single concept. The notebooks include **plain-language explanations** before each step (written for analytics students who are not programmers): what the code is computing, what to look for in the output, and how the charts support the decision story.
+## Practice notebooks
 
-| # | File | Topic | Section |
-|---|------|--------|---------|
-| 1 | `lesson11_concept01_monte_carlo_simulation.ipynb` | Monte Carlo simulation for testing decisions under uncertainty | Section 1 |
-| 2 | `lesson11_concept02_optimize_then_simulate.ipynb` | The optimize-then-simulate workflow; side-by-side plan comparison | Section 2 |
-| 3 | `lesson11_concept03_ml_prescriptive_workflows.ipynb` | ML demand forecasting feeding inventory optimization; the handoff problem | Section 3 |
-| 4 | `lesson11_concept04_genai_modeling_partner.ipynb` | GenAI as formulation, interpretation, and communication assistant; validation rule | Section 4 |
-| 5 | `lesson11_concept05_ethical_considerations.ipynb` | Bias in AI-assisted hiring; four-stage ethical audit; fairness constraints | Section 5 |
+This lesson has six practice notebooks. There is nothing to hand in. Each one ends with a **Your turn** section: predict a result, change one number, and check your answer.
 
-### Open in Jupyter or Google Colab
+### 1. Play the Same Day 10,000 Times
 
-Use the same Colab URL pattern as other lessons: `main` branch on `scottalanturner/prescriptive-analytics`.
+- Simulation tests one decision on thousands of made-up days.
+- A plan that works on average can fail half of the time.
+- It tells you how often, and how badly. You decide what's acceptable.
 
-| # | Jupyter (local) | Google Colab |
-|---|-----------------|--------------|
-| 1 | [Open notebook](./lesson11_concept01_monte_carlo_simulation.ipynb) | [Open in Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson11/lesson11_concept01_monte_carlo_simulation.ipynb) |
-| 2 | [Open notebook](./lesson11_concept02_optimize_then_simulate.ipynb) | [Open in Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson11/lesson11_concept02_optimize_then_simulate.ipynb) |
-| 3 | [Open notebook](./lesson11_concept03_ml_prescriptive_workflows.ipynb) | [Open in Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson11/lesson11_concept03_ml_prescriptive_workflows.ipynb) |
-| 4 | [Open notebook](./lesson11_concept04_genai_modeling_partner.ipynb) | [Open in Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson11/lesson11_concept04_genai_modeling_partner.ipynb) |
-| 5 | [Open notebook](./lesson11_concept05_ethical_considerations.ipynb) | [Open in Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson11/lesson11_concept05_ethical_considerations.ipynb) |
+[📓 Open in Jupyter](./lesson11_concept01_monte_carlo_simulation.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson11/lesson11_concept01_monte_carlo_simulation.ipynb)
 
----
+### 2. Find the Best Plan, Then Test It
 
-## Notebook Summaries
+- Optimize first to find a plan. Then simulate to see how it holds up.
+- The promised result is often the best case.
+- Compare a few plans on the same made-up days.
 
-### concept01 — Monte Carlo Simulation
+[📓 Open in Jupyter](./lesson11_concept02_optimize_then_simulate.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson11/lesson11_concept02_optimize_then_simulate.ipynb)
 
-**Scenario:** Hospital shift staffing — how many nurses per shift?  
-**Teaches:** The difference between a deterministic model (one answer) and Monte Carlo simulation (a distribution of outcomes). Students run 1,000 demand scenarios across four staffing levels, read the resulting distributions, and use tail risk (P5, P95) alongside mean cost to make a risk-informed staffing decision.  
-**Key concepts:** Deterministic vs. simulation, outcome distribution, tail risk, when to use simulation  
-**Packages:** numpy, matplotlib, pandas
+### 3. When a Prediction Becomes a Plan
 
----
+- Machine learning makes predictions. They become inputs to the optimization model.
+- Pass along the uncertainty, not just the number.
+- If the prediction is wrong, the plan is wrong too.
 
-### concept02 — Optimize Then Simulate
+[📓 Open in Jupyter](./lesson11_concept03_ml_prescriptive_workflows.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson11/lesson11_concept03_ml_prescriptive_workflows.ipynb)
 
-**Scenario:** Weekly production planning with uncertain demand  
-**Teaches:** The two-step workflow: optimize first (get a principled starting point), then simulate (test robustness under uncertainty). Students compare three candidate production plans — lean, optimal, and buffered — under the same 1,000 demand scenarios and learn that mean outcome alone is not the whole story.  
-**Key concepts:** Optimize-then-simulate pipeline, side-by-side plan comparison, tail risk vs. mean, common mistakes  
-**Packages:** numpy, matplotlib, pandas, pulp
+### 4. Check the AI's Work
 
----
+- AI speeds up the first draft. Every answer still needs a person to check it.
+- Sounding confident isn't the same as being right.
+- Check what it says against the model and the data, one sentence at a time.
 
-### concept03 — ML in Prescriptive Workflows
+[📓 Open in Jupyter](./lesson11_concept04_genai_modeling_partner.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson11/lesson11_concept04_genai_modeling_partner.ipynb)
 
-**Scenario:** Grocery store inventory optimization fed by a demand forecast model  
-**Teaches:** How ML predictions (demand forecasts, risk scores) become optimization inputs — and what happens when those predictions are wrong. Students train a simple linear regression forecast, feed the point forecast into an inventory optimizer, observe the "handoff problem" when the forecast is off, and then improve the process by passing forecast uncertainty into simulation.  
-**Key concepts:** Data → ML prediction → optimization → recommendation pipeline, handoff problem, end-to-end validation, what ML cannot do  
-**Packages:** numpy, matplotlib, pandas, scikit-learn, pulp
+### 5. How Bias Gets Into a Model
 
----
+- A model trained on unfair history learns to be unfair.
+- An optimizer can make a small bias much bigger.
+- Every model has someone's values in it: the objective, the constraints and the data. Examine them.
 
-### concept04 — GenAI as a Modeling Partner
+[📓 Open in Jupyter](./lesson11_concept05_ethical_considerations.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson11/lesson11_concept05_ethical_considerations.ipynb)
 
-**Scenario:** Call center staffing optimization  
-**Teaches:** Three practical GenAI roles — formulation assistant (translating a business problem into model components), interpretation assistant (explaining model output in plain English), and communication assistant (drafting stakeholder memos). Each role is demonstrated with a simulated LLM response followed by a structured human validation step showing what the LLM got right and wrong.  
-**Key concepts:** Formulation / interpretation / communication roles, validation rule, trust-but-verify, professional GenAI competency  
-**Packages:** numpy, matplotlib, pandas, pulp  
-**Note:** LLM responses are simulated as pre-written text; no API key required.
+### 6. When Bad Things Happen Together
 
----
+- Ask whether the bad things could happen at the same time.
+- Treating linked risks as separate makes real risk look smaller.
+- An average won't show you the problem.
 
-### concept05 — Ethical Considerations
+[📓 Open in Jupyter](./lesson11_concept06_linked_risks.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson11/lesson11_concept06_linked_risks.ipynb)
 
-**Scenario:** AI-assisted hiring — ML scoring + optimization for interview slot allocation  
-**Teaches:** How bias in historical hiring data propagates through an ML model into an optimization recommendation, producing discriminatory outcomes even when group membership is not an explicit model input. Students observe the biased pipeline in action, apply a four-stage ethical audit framework, then add a fairness constraint and compare outcomes with and without it.  
-**Key concepts:** Bias in training data, disparate impact, four-stage ethical audit (before / during / after / AI-specific), fairness constraints, constraint omission as an ethical choice, human accountability  
-**Packages:** numpy, matplotlib, pandas, pulp
+## Running the notebooks
 
+Open a notebook in Google Colab or Jupyter and run the cells in order, starting at the top. The first code cell installs anything it needs.
