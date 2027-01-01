@@ -29,7 +29,7 @@ By the end of this lesson, you will understand:
 
 ## Notebooks
 
-This lesson includes three notebooks, about 40 minutes each. Each one ends with a **Your turn** section: predict a result, change one number, and explain what happened in your own words.
+This lesson includes three practice notebooks. There is nothing to hand in. Each one ends with a **Your turn** section: predict a result, change one number, and check your answer.
 
 ### Notebook 1: Analytics Continuum
 **File**: `lesson01_concept01_analytics_continuum.ipynb`
