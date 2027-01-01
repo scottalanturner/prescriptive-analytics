@@ -93,7 +93,7 @@ Use a language model (ChatGPT, Claude, Copilot, etc.) with this process:
 
 1. Clone or download this repository.
 2. Navigate to `Assignments/04SchedulingInYourDomain/`.
-3. Install required packages: `pip install pulp pandas matplotlib`
+3. Install required packages: `pip install "pulp<4" pandas matplotlib`
 4. Open `assignment_template.ipynb` in Jupyter Notebook or JupyterLab.
 5. Follow the notebook sections in order and complete all TODO prompts.
 

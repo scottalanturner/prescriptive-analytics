@@ -106,7 +106,7 @@ Click the link below to open the assignment notebook directly in Google Colab:
 2. Navigate to `Assignments/Midterm-Project/`
 3. Install required packages:
    ```bash
-   pip install pulp pandas matplotlib numpy
+   pip install "pulp<4" pandas matplotlib numpy
    ```
 4. Open `assignment_template.ipynb` in Jupyter Notebook or JupyterLab
 

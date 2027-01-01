@@ -62,7 +62,7 @@ There is no single provided dataset; your problem is field-specific. You will **
 
 1. Clone or download this repository.
 2. Navigate to `Assignments/02ResourceAllocationSensitivity/`.
-3. Install required packages: `pip install pulp pandas matplotlib`
+3. Install required packages: `pip install "pulp<4" pandas matplotlib`
 4. Open `assignment_template.ipynb` in Jupyter Notebook or JupyterLab.
 5. Follow the notebook: create your synthetic CSV (or paste it into the data cell), then complete all parts.
 
