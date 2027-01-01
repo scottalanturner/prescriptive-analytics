@@ -1,155 +1,85 @@
-# Lesson 6: Network Optimization
-
-Welcome to Lesson 6 of Prescriptive Analytics! This lesson introduces network optimization, a powerful approach for modeling systems with flows, connections, and capacity constraints.
+# Lesson 6: Network and Flow Decisions in Business
 
 ## Learning Objectives
 
-By the end of this lesson, you will understand:
+By the end of this lesson, you will be able to:
 
-- **Networks as Nodes and Links**: How to model systems as networks
-- **Flow and Capacity**: How to model flows through networks with capacity constraints
-- **Bottlenecks**: How to identify and understand bottlenecks in networks
-- **Network Tradeoffs**: How tradeoffs emerge in network optimization
-- **Interpreting Network Solutions**: How to understand and communicate network optimization results
-- **Supply Chain Networks**: How to apply network optimization to supply chains
-- **Modeling Pitfalls**: Common mistakes when modeling networks
+- Describe a problem as nodes, links and flow
+- Compare flow with capacity, hour by hour
+- Find the bottleneck that sets the pace
+- Find the one failure that stops a supply chain
+- Balance cost, speed and reliability, and question a network solution
 
-## Core Concepts
+## The main ideas
 
-### 1. Networks as Nodes and Links
-- Networks model systems with connections and flows
-- Nodes represent locations, facilities, or decision points
-- Links represent connections, routes, or relationships
+| You can now | What we learned |
+| --- | --- |
+| Describe a network | Nodes are places, links connect them, flow is what moves |
+| Compare flow with capacity | Use the rate per hour, not the total for the day |
+| Find the bottleneck | In a chain, the lowest capacity sets the pace |
+| Find what stops a supply chain | Resilience depends on structure, not just more suppliers |
+| Balance tradeoffs and question solutions | Improving one objective may worsen another. Check assumptions |
 
-### 2. Flow and Capacity
-- Flows represent movement through networks
-- Capacity constraints limit flows
-- Understanding flow and capacity is essential for network optimization
+## Practice notebooks
 
-### 3. Bottlenecks
-- Bottlenecks limit network performance
-- Identifying bottlenecks helps improve network efficiency
-- Bottlenecks reveal where investments are most valuable
+This lesson has seven practice notebooks. There is nothing to hand in. Each one ends with a **Your turn** section: predict a result, change one number, and check your answer.
 
-### 4. Network Tradeoffs
-- Network optimization involves tradeoffs between cost, service, and capacity
-- Improving one aspect often requires sacrificing another
-- Models help navigate these tradeoffs
+### 1. Networks: Nodes, Links and What Flows
 
-### 5. Interpreting Network Solutions
-- Network solutions show flows, routes, and utilization
-- Understanding solutions requires network context
-- Solutions must be communicated clearly to stakeholders
-
-### 6. Supply Chain Networks
-- Supply chains are networks of suppliers, facilities, and customers
-- Network optimization helps optimize supply chain flows
-- Supply chain networks have unique characteristics
-
-### 7. Modeling Pitfalls
-- Common mistakes when modeling networks
-- How to avoid these mistakes
-- Best practices for network modeling
-
-## Notebooks
-
-This lesson includes seven interactive Jupyter notebooks. Each notebook is self-contained and includes extensive explanations, code examples, and visualizations.
-
-### Notebook 1: Networks as Nodes and Links
-**File**: `lesson06_concept01_networks_as_nodes_and_links.ipynb`
-
-This notebook introduces network modeling using nodes and links. You'll learn:
-- How to represent systems as networks
-- What nodes and links represent
-- How to structure network problems
-
-**Key Learning**: Networks model systems with connections and flows. Nodes represent locations or decision points; links represent connections or routes.
+- Nodes are places or decision points. Links connect them. Flow is anything that moves.
+- Draw the network first. Weak spots are easier to see than to read.
+- The same idea works for roads, pipes, computers and people.
 
 [📓 Open in Jupyter](./lesson06_concept01_networks_as_nodes_and_links.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson06/lesson06_concept01_networks_as_nodes_and_links.ipynb)
 
----
+### 2. Flow and Capacity: Per Hour, Not Per Day
 
-### Notebook 2: Flow and Capacity
-**File**: `lesson06_concept02_flow_and_capacity.ipynb`
-
-This notebook demonstrates how to model flows and capacity constraints in networks. You'll see:
-- How flows move through networks
-- How capacity constraints limit flows
-- How to model flow and capacity in optimization
-
-**Key Learning**: Flows represent movement through networks. Capacity constraints limit flows and are essential for realistic network models.
+- Flow is anything that moves through the network: goods, people or information.
+- Capacity limits how much can move in an hour or a minute.
+- Compare capacity with the busiest hour, not with the daily total.
 
 [📓 Open in Jupyter](./lesson06_concept02_flow_and_capacity.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson06/lesson06_concept02_flow_and_capacity.ipynb)
 
----
+### 3. Bottlenecks: The Slowest Step Sets the Pace
 
-### Notebook 3: Bottlenecks
-**File**: `lesson06_concept03_bottlenecks.ipynb`
-
-This notebook explores how to identify and understand bottlenecks in networks. You'll learn:
-- What bottlenecks are and why they matter
-- How to identify bottlenecks in solutions
-- How bottlenecks affect network performance
-
-**Key Learning**: Bottlenecks limit network performance. Identifying bottlenecks helps improve efficiency and reveals where investments are most valuable.
+- In a chain, the bottleneck decides how much gets through.
+- Improving any other step changes nothing.
+- When you fix a bottleneck, look for the next one.
 
 [📓 Open in Jupyter](./lesson06_concept03_bottlenecks.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson06/lesson06_concept03_bottlenecks.ipynb)
 
----
+### 4. Cost, Speed and Reliability: Pick Two
 
-### Notebook 4: Network Tradeoffs
-**File**: `lesson06_concept04_network_tradeoffs.ipynb`
-
-This notebook demonstrates tradeoffs in network optimization. You'll see:
-- How tradeoffs emerge in network problems
-- Tradeoffs between cost, service, and capacity
-- How models help navigate network tradeoffs
-
-**Key Learning**: Network optimization involves tradeoffs between cost, service, and capacity. Models help you understand and navigate these tradeoffs systematically.
+- Cost, speed and reliability usually pull against each other.
+- Count the cost of waiting and the cost of being late, not only the shipping bill.
+- The right route depends on what you're moving.
 
 [📓 Open in Jupyter](./lesson06_concept04_network_tradeoffs.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson06/lesson06_concept04_network_tradeoffs.ipynb)
 
----
+### 5. Checking a Network Solution Against the Real World
 
-### Notebook 5: Interpreting Network Solutions
-**File**: `lesson06_concept05_interpreting_network_solutions.ipynb`
-
-This notebook demonstrates how to interpret network optimization results. You'll learn:
-- How to understand flow patterns
-- How to interpret capacity utilization
-- How to communicate network solutions effectively
-
-**Key Learning**: Network solutions show flows, routes, and utilization. Understanding solutions requires network context and clear communication.
+- A network solution depends on assumptions about structure, capacity and cost.
+- A plan that looks cheaper may simply be impossible.
+- Show the plan to the people who work on the network.
 
 [📓 Open in Jupyter](./lesson06_concept05_interpreting_network_solutions.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson06/lesson06_concept05_interpreting_network_solutions.ipynb)
 
----
+### 6. Supply Chains: The One Failure That Stops Everything
 
-### Notebook 6: Supply Chain Networks
-**File**: `lesson06_concept06_supply_chain_networks.ipynb`
-
-This notebook applies network optimization to supply chain problems. You'll see:
-- How to model supply chains as networks
-- Unique characteristics of supply chain networks
-- How to optimize supply chain flows
-
-**Key Learning**: Supply chains are networks of suppliers, facilities, and customers. Network optimization helps optimize supply chain flows and performance.
+- Resilience depends on how the network is built, not on how many suppliers it has.
+- Remove each node in turn, and see what stops.
+- Protect the node that stops everything first.
 
 [📓 Open in Jupyter](./lesson06_concept06_supply_chain_networks.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson06/lesson06_concept06_supply_chain_networks.ipynb)
 
----
+### 7. Common Pitfalls: The Road That Changes at 8 a.m.
 
-### Notebook 7: Modeling Pitfalls
-**File**: `lesson06_concept07_modeling_pitfalls.ipynb`
-
-This notebook explores common mistakes when modeling networks. You'll learn:
-- Common network modeling pitfalls
-- How to avoid these mistakes
-- Best practices for network modeling
-
-**Key Learning**: Common mistakes in network modeling can lead to poor solutions. Understanding pitfalls helps you build better network models.
+- Capacity and travel time can change with the hour, the day or the season.
+- A model can't recommend a place it doesn't know about.
+- A mistake that shows up only sometimes is the hardest one to notice.
 
 [📓 Open in Jupyter](./lesson06_concept07_modeling_pitfalls.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson06/lesson06_concept07_modeling_pitfalls.ipynb)
 
----
+## Running the notebooks
 
+Open a notebook in Google Colab or Jupyter and run the cells in order, starting at the top. The first code cell installs anything it needs.

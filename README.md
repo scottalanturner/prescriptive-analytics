@@ -106,7 +106,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 6: Network Optimization](./Lesson06/)
+### [Lesson 6: Network and Flow Decisions in Business](./Lesson06/)
 
 **Overview**: This lesson introduces network optimization, a powerful approach for modeling systems with flows, connections, and capacity constraints.
 
