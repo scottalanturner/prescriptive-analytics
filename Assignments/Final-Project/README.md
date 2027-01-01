@@ -152,7 +152,7 @@ Your slides tell the story to the VP. They are not a printout of your notebook. 
 
 **What "briefing a VP" means in practice:** Avoid jargon. Never say "my objective function" — say "what the model is trying to minimize." Never say "binary variable" — say "a yes/no decision." The goal is for a non-technical person to fully understand what you recommend and why.
 
-**Peer engagement: class discussion.** A class discussion thread will be open during presentations. After each presenter finishes and before the next begins, you have 2 minutes to post a reply to the thread with two things: (1) the presenter's recommendation in one sentence, and (2) one question or pushback you would raise. Do this for every classmate. This is graded on completion and counts toward your presentation score — see the rubric.
+**Peer engagement: Canvas discussion.** A Canvas discussion thread will be open during presentations. After each presenter finishes and before the next begins, you have 2 minutes to post a reply to the thread with two things: (1) the presenter's recommendation in one sentence, and (2) one question or pushback you would raise. Do this for every classmate. This is graded on completion and counts toward your presentation score — see the rubric.
 
 ---
 

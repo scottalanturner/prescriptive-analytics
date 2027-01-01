@@ -53,4 +53,4 @@ The [rubric](midterm_rubric.docx) has the points. Three charts are required, and
 
 ## If you need help
 
-Look back at **Lessons 2 to 5**, and then post your question in the class discussion or email me. Tell me which step you're on and what you've tried.
+Look back at **Lessons 2 to 5**, and then post your question in the Canvas discussion or email me. Tell me which step you're on and what you've tried.
