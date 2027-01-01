@@ -74,7 +74,7 @@ This is a real tension that every analyst faces. Stakeholders want clear answers
 
 ## Assignment
 
-Assignments for this week are posted in Blackboard.
+Assignments for this week are posted in Canvas.
 
-- **Reading Questions** — Submit written responses in Blackboard
-- **Discussion Post** — Post and reply to classmates in the Discussion Board
+- **Reading Questions** — Submit written responses in Canvas
+- **Discussion Post** — Post and reply to classmates in the Canvas discussion

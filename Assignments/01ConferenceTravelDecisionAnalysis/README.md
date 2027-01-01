@@ -47,4 +47,4 @@ The [rubric](rubric.md) has the points.
 
 ## If you need help
 
-Look back at **Lesson 2**, and then post your question in the class discussion or email me. Tell me which step you're on and what you've tried.
+Look back at **Lesson 2**, and then post your question in the Canvas discussion or email me. Tell me which step you're on and what you've tried.
