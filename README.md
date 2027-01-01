@@ -204,6 +204,14 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ## Assignments
 
+### [Homework 0: Set Up GitHub](./Assignments/00GitHubSetup/)
+
+**Overview**: Start here. Create your homework repository, practice turning in a notebook, and submit your first link. It also explains what your instructor looks for in each assignment.
+
+[📋 Go to Homework 0 →](./Assignments/00GitHubSetup/)
+
+---
+
 ### [Assignment 1: Conference Travel Decision Analysis](./Assignments/01ConferenceTravelDecisionAnalysis/)
 
 **Overview**: Apply decision framing from Lesson 2 to a conference travel decision: decision variables, objectives vs constraints, hard vs soft constraints, tradeoffs, and a PuLP optimization model.
