@@ -159,17 +159,3 @@ This notebook explores how data quality affects solution quality. You'll learn:
 
 ---
 
-### Notebook 8: Parameter Source Tracking
-**File**: `lesson04_concept08_parameter_source_tracking.ipynb`
-
-This notebook demonstrates the importance of tracking where parameters come from. You'll see:
-- Why source tracking matters
-- How different sources have different reliability
-- How to manage uncertainty through source tracking
-
-**Key Learning**: Knowing where parameters come from helps assess reliability. Tracking sources enables better uncertainty management and solution validation.
-
-[📓 Open in Jupyter](./lesson04_concept08_parameter_source_tracking.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson04/lesson04_concept08_parameter_source_tracking.ipynb)
-
----
-

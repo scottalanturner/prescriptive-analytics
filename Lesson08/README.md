@@ -1,135 +1,65 @@
-# Lesson 8: Penalties and Goal Programming
+# Lesson 8: Logical Constraints and Advanced Integer Decision Models
 
-Welcome to Lesson 8 of Prescriptive Analytics! This lesson explores how to handle multiple objectives and soft constraints using penalties and goal programming approaches.
+This lesson shows how real policies, such as "if we open the night shift, we must assign a supervisor," become rules that a model has to follow.
 
 ## Learning Objectives
 
-By the end of this lesson, you will understand:
+By the end of this lesson, you will be able to:
 
-- **Penalties in Practice**: How to use penalties to handle soft constraints and multiple objectives
-- **Goal Programming Intuition**: How goal programming balances competing objectives
-- **Stakeholder Conflicts**: How to model and resolve conflicts between stakeholders
-- **Policy Realism**: How to ensure penalty-based solutions are realistic and implementable
-- **Brittleness Demonstration**: How penalty-based solutions can be fragile
-- **Penalty Sensitivity**: How sensitive solutions are to penalty values
-
-## Core Concepts
-
-### 1. Penalties in Practice
-- Penalties convert soft constraints into objective terms
-- Penalties allow tradeoffs between constraint violations and objectives
-- Choosing penalty values is critical and challenging
-
-### 2. Goal Programming Intuition
-- Goal programming seeks to achieve target values for multiple objectives
-- It minimizes deviations from goals
-- It provides a structured way to balance competing objectives
-
-### 3. Stakeholder Conflicts
-- Different stakeholders have different objectives
-- Models must balance competing stakeholder interests
-- Penalties and goal programming help resolve conflicts
-
-### 4. Policy Realism
-- Penalty-based solutions must be realistic and implementable
-- Solutions should align with organizational policies
-- Validation ensures solutions make practical sense
-
-### 5. Brittleness Demonstration
-- Penalty-based solutions can be very sensitive to penalty values
-- Small changes in penalties can cause large solution changes
-- Understanding brittleness helps assess solution robustness
-
-### 6. Penalty Sensitivity
-- Solutions are sensitive to penalty values
-- Choosing appropriate penalties is difficult
-- Sensitivity analysis helps understand penalty impacts
+- Rewrite a business policy as a clear IF-THEN rule
+- Explain what an indicator variable does
+- Tell either-or, mutually exclusive and complementary choices apart
+- Find the policies that conflict when a model has no solution
+- Explain whether a recommendation was a free choice or was forced by a rule
 
 ## Notebooks
 
-This lesson includes six interactive Jupyter notebooks. Each notebook is self-contained and includes extensive explanations, code examples, and visualizations.
+There are six notebooks, one per concept. Work through them in order.
 
-### Notebook 1: Penalties in Practice
-**File**: `lesson08_concept01_penalties_in_practice.ipynb`
+### Notebook 1: Introduction to Logical Constraints
 
-This notebook demonstrates how to use penalties in optimization models. You'll learn:
-- How penalties convert soft constraints into objectives
-- How to choose penalty values
-- When to use penalties versus hard constraints
+Staff a night shift with and without the rule "if the night shift is open, a supervisor must be assigned."
 
-**Key Learning**: Penalties allow tradeoffs between constraint violations and objectives. Choosing appropriate penalty values is critical and challenging.
+**Key learning**: Yes/no decisions alone are not enough. Policy rules have to be written into the model.
 
-[📓 Open in Jupyter](./lesson08_concept01_penalties_in_practice.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson08/lesson08_concept01_penalties_in_practice.ipynb)
+[📓 Open in Jupyter](./lesson08_concept01_introduction_to_logical_constraints.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson08/lesson08_concept01_introduction_to_logical_constraints.ipynb)
 
----
+### Notebook 2: Indicator Variables and IF-THEN Logic
 
-### Notebook 2: Goal Programming Intuition
-**File**: `lesson08_concept02_goal_programming_intuition.ipynb`
+Choose technology projects when any AI project also requires a data governance project.
 
-This notebook introduces goal programming as an approach to multiple objectives. You'll see:
-- How goal programming balances competing objectives
-- How to set goals and minimize deviations
-- How goal programming differs from single-objective optimization
+**Key learning**: An indicator variable acts as a switch that turns a policy on when its condition is met.
 
-**Key Learning**: Goal programming seeks to achieve target values for multiple objectives by minimizing deviations from goals. It provides a structured way to balance competing objectives.
+[📓 Open in Jupyter](./lesson08_concept02_indicator_variables_and_if_then_logic.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson08/lesson08_concept02_indicator_variables_and_if_then_logic.ipynb)
 
-[📓 Open in Jupyter](./lesson08_concept02_goal_programming_intuition.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson08/lesson08_concept02_goal_programming_intuition.ipynb)
+### Notebook 3: Either-Or, Mutually Exclusive, and Complementary Choices
 
----
+Compare three rules for picking between two vendors.
 
-### Notebook 3: Stakeholder Conflicts
-**File**: `lesson08_concept03_stakeholder_conflicts.ipynb`
+**Key learning**: Small wording differences in a policy allow different combinations.
 
-This notebook explores how to model and resolve conflicts between stakeholders. You'll learn:
-- How different stakeholders have different objectives
-- How to balance competing stakeholder interests
-- How penalties and goal programming help resolve conflicts
+[📓 Open in Jupyter](./lesson08_concept03_either_or_mutually_exclusive_and_complementary_choices.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson08/lesson08_concept03_either_or_mutually_exclusive_and_complementary_choices.ipynb)
 
-**Key Learning**: Different stakeholders have different objectives. Models must balance competing interests, and penalties/goal programming provide tools to do this.
+### Notebook 4: Policy Stacks, Indicators, and Infeasibility
 
-[📓 Open in Jupyter](./lesson08_concept03_stakeholder_conflicts.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson08/lesson08_concept03_stakeholder_conflicts.ipynb)
+Add one policy too many to a shift schedule, then find the two that conflict.
 
----
+**Key learning**: When no solution exists, relax one rule at a time to find the conflict.
 
-### Notebook 4: Policy Realism
-**File**: `lesson08_concept04_policy_realism.ipynb`
+[📓 Open in Jupyter](./lesson08_concept04_policy_stacks_indicators_and_infeasibility.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson08/lesson08_concept04_policy_stacks_indicators_and_infeasibility.ipynb)
 
-This notebook demonstrates how to ensure penalty-based solutions are realistic. You'll see:
-- How to validate that solutions align with policies
-- How to ensure solutions are implementable
-- How to balance optimization with policy requirements
+### Notebook 5: Interpreting Logically Constrained Solutions
 
-**Key Learning**: Penalty-based solutions must be realistic and implementable. Solutions should align with organizational policies and be validated for practicality.
+Explain why each project in a portfolio was selected.
 
-[📓 Open in Jupyter](./lesson08_concept04_policy_realism.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson08/lesson08_concept04_policy_realism.ipynb)
+**Key learning**: Some choices improve the goal. Others were forced by a rule.
 
----
+[📓 Open in Jupyter](./lesson08_concept05_interpreting_logically_constrained_solutions.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson08/lesson08_concept05_interpreting_logically_constrained_solutions.ipynb)
 
-### Notebook 5: Brittleness Demonstration
-**File**: `lesson08_concept05_brittleness_demonstration.ipynb`
+### Notebook 6: Capstone: Combining the Rules
 
-This notebook demonstrates how penalty-based solutions can be fragile. You'll learn:
-- How solutions change with penalty values
-- Why solutions can be brittle
-- How to identify and address brittleness
+Choose which of three facilities to open under three policies at once.
 
-**Key Learning**: Penalty-based solutions can be very sensitive to penalty values. Small changes in penalties can cause large solution changes, making solutions brittle.
+**Key learning**: If-then, either-or and mutually exclusive rules can work together in one model.
 
-[📓 Open in Jupyter](./lesson08_concept05_brittleness_demonstration.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson08/lesson08_concept05_brittleness_demonstration.ipynb)
-
----
-
-### Notebook 6: Penalty Sensitivity
-**File**: `lesson08_concept06_penalty_sensitivity.ipynb`
-
-This notebook explores how sensitive solutions are to penalty values. You'll see:
-- How to perform sensitivity analysis on penalties
-- How to identify critical penalty values
-- How to choose robust penalty values
-
-**Key Learning**: Solutions are sensitive to penalty values. Sensitivity analysis helps understand penalty impacts and choose robust penalty values.
-
-[📓 Open in Jupyter](./lesson08_concept06_penalty_sensitivity.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson08/lesson08_concept06_penalty_sensitivity.ipynb)
-
----
-
+[📓 Open in Jupyter](./lesson08_concept06_capstone_logical_policies_example.ipynb) | [🔗 Open in Google Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Lesson08/lesson08_concept06_capstone_logical_policies_example.ipynb)
