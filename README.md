@@ -74,7 +74,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 4: Parameters and Data Quality](./Lesson04/)
+### [Lesson 4: Linear Optimization Fundamentals and Parameter Risk](./Lesson04/)
 
 **Overview**: This lesson focuses on understanding parameters, their sources, and how data quality impacts optimization results.
 
