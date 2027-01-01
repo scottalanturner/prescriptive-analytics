@@ -170,7 +170,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 10: Nonlinear Optimization](./Lesson10/)
+### [Lesson 10: Nonlinear Relationships and Diminishing Returns](./Lesson10/)
 
 **Overview**: This lesson introduces nonlinear optimization, where relationships between variables are not linear.
 
