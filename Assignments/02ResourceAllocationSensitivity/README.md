@@ -1,97 +1,55 @@
-# Assignment 02: Resource Allocation Under Uncertainty
+# Assignment 2: Resource Allocation Under Uncertainty
 
-## Overview
+You have a limited amount of something, such as money or hours, and **five ways to use it**. You pick a decision from **your own field**, find the best split, and find out how much you can trust it. Then a manager changes their mind.
 
-This assignment asks you to apply prescriptive analytics in **your own field**: you choose a resource allocation problem (e.g. ad spend across channels, credit across segments, staff across shifts), create a small synthetic dataset, build an optimization model, run sensitivity analysis and validation, then respond to a **stakeholder change of mind** with an updated model and comparison. You will turn in one Jupyter notebook with clear documentation and an executive summary suitable to hand off to a manager.
-
-## Learning Objectives
-
-- Identify a **resource allocation** decision in your field (what to allocate, across what options, to what objective).
-- Distinguish **decision variables** vs **inputs/parameters**; list **3 key parameters** with uncertainty (source and why they might differ from reality).
-- Perform **sensitivity analysis** (vary 3 parameters ±20%); identify which parameter is **most critical**.
-- Run **one what-if scenario** (e.g. budget -20%, demand +20%) and compare to base.
-- Apply **validation**: 1–2 **sanity checks** and a **robust vs fragile** assessment.
-- **Part 2:** Respond to a **stakeholder change of mind** (e.g. new constraint, different objective, budget cut); update the model, compare Part 1 vs Part 2 solutions, and create a comparison visualization.
-- Communicate results in an **elegant final write-up** suitable for a decision-maker.
-
-## Assignment Structure
-
-### Part 1: Base Analysis
-- Create your synthetic dataset (CSV, 5 options) using the step-by-step in the notebook.
-- Decision statement, decision variables vs inputs, objectives and constraints.
-- Key parameters and uncertainty (table: name, source, why it might differ from reality).
-- PuLP model: build, solve, interpret base solution.
-- Sensitivity analysis: vary 3 parameters ±20%; identify most critical; **one sensitivity visualization**.
-- One what-if scenario (e.g. budget -20%); compare to base.
-- Validation: 1–2 sanity checks; robust vs fragile assessment.
-
-### Part 2: Stakeholder Change of Mind
-- Choose **one** scenario (e.g. budget cut 15–20%; minimum allocation to one option; different objective; new constraint such as “no option &gt; 40% of total”).
-- Update the PuLP model and solve.
-- **At least one comparison visualization** (Part 1 vs Part 2 allocation or objective).
-- Impact analysis: what changed, why it matters, what you would brief the stakeholder.
-
-### Executive Summary
-- Professional write-up covering: key decision and model, sensitivity findings, validation, stakeholder change impact, final recommendation, key insights. No placeholders or [TODO] left.
-
-## Choose Your Context
-
-Pick **one** context for your allocation problem (do not reuse Assignment 1’s conference travel):
-
-| Context | What you allocate | Limited resource | Example objective |
-|--------|--------------------|------------------|--------------------|
-| **Marketing** | Ad spend across channels | Total budget | Maximize conversions/reach |
-| **Credit risk** | Credit/approval across segments | Capital or exposure limit | Balance return and risk |
-| **Staff/operations** | Staff or shifts to meet demand | Headcount or hours | Meet requests at acceptable cost |
-| **Baseball** | Playing time, lineup, or roster | Roster/salary cap/rules | Maximize runs or win probability |
-| **Generic** | Budget or time across options | Budget or time cap | Maximize benefit |
-
-## Creating Your Synthetic Dataset
-
-There is no single provided dataset; your problem is field-specific. You will **create a synthetic (made-up) dataset** as **CSV** with **exactly 5 rows** (5 options) and one constraint value. Use a language model (e.g. ChatGPT, Claude, Copilot) following the **step-by-step instructions in the notebook** (what to ask for, how to request CSV, how to load it). Document in one sentence that you used an LLM and what the dataset contains (number of options, constraint name and value).
-
-## Getting Started
-
-### Option 1: Open in Google Colab
+Goes with **Lessons 4 and 5**.
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Assignments/02ResourceAllocationSensitivity/assignment_template.ipynb)
 
-**Direct Link:** [Open Assignment in Colab](https://colab.research.google.com/github/scottalanturner/prescriptive-analytics/blob/main/Assignments/02ResourceAllocationSensitivity/assignment_template.ipynb)
+Open the notebook with the button above, then choose **Copy to Drive** so your changes are saved. You don't need to install anything.
 
-### Option 2: Run Locally
+## What you'll do
 
-1. Clone or download this repository.
-2. Navigate to `Assignments/02ResourceAllocationSensitivity/`.
-3. Install required packages: `pip install "pulp<4" pandas matplotlib`
-4. Open `assignment_template.ipynb` in Jupyter Notebook or JupyterLab.
-5. Follow the notebook: create your synthetic CSV (or paste it into the data cell), then complete all parts.
+1. **Frame the decision and make your data.** The notebook has a prompt you can paste into an AI tool.
+2. **Solve it and test it.** Change three inputs by 20%, try one what-if, and decide if your plan is robust or fragile.
+3. **Someone changes their mind.** Choose one change and compare before and after.
+4. **Write it up** in one page for your manager.
 
-## Deliverables (What to Turn In)
+Each step in the notebook tells you what to do, why it matters, and what a good answer has in it. Most steps have an example answer you can open. The model and the charts already work. You change the marked values and explain what you see.
 
-- **Completed Jupyter Notebook** (`assignment_template.ipynb` or the same notebook renamed with your name): All cells run in order with no errors; all TODOs completed (no bare “[TODO]” or empty prompts left).
-- **GitHub repository**: The notebook and any data files (e.g. `options_data.csv` if you saved one) in the repo. Repository must be accessible via the link you submit.
-- **README in the repo**: Your name and any notes (e.g. context chosen, how you generated the synthetic data). Optionally a one-line description of the project.
-- **Submission**: The GitHub repository link submitted through the course submission system.
+**Choose a topic that isn't conference travel.** Some ideas:
 
-Nothing elset.
+| Field | What you divide | Across |
+|---|---|---|
+| Marketing | Ad money | Channels |
+| Banking | Money to lend | Customer groups |
+| Operations | Staff hours | Services or shifts |
+| Sports | Practice time or salary | Players |
+| Anything else | A budget or hours | Projects |
 
-## Expectations: What to Check Before Submitting
+## What I'm looking for
 
-Run through this checklist before you submit:
+This is about judgment, not code. You may use AI to help, but the explanations have to be yours, and you have to understand them.
 
-- **Is the Executive Summary there?** The final write-up section is complete, with all subsections filled in (key decision and model, sensitivity findings, validation, stakeholder change, final recommendation, key insights). No placeholder text or “[TODO]” left in the summary.
-- **Are there grammatical errors?** Proofread the markdown and narrative cells (especially the Executive Summary and impact analysis). Fix spelling, punctuation, and sentence structure.
-- **Are there formatting errors?** Headings, lists, and code output look correct. The notebook runs from top to bottom without errors. No broken or inconsistent formatting.
-- **Is this in a format you would hand off to a manager?** The narrative is professional and clear. A reader could use the Executive Summary and key findings without reading the code. It is suitable to share with a non-technical stakeholder.
-- **Are the graphics properly labeled and referenced in the text?** Every figure (sensitivity chart, Part 1 vs Part 2 comparison, etc.) has a clear title and axis labels. In the markdown or summary, each figure is referred to (e.g. “As shown in the sensitivity chart…”, “The comparison below…”). The reader knows what each graphic shows and why it matters.
+The [rubric](rubric.md) has the points.
 
-The rubric used for grading is provided separately.
+## How to submit
 
-## Resources
+<!-- SUBMISSION: this section is the only place on this page with submission steps. -->
 
-- [PuLP Documentation](https://coin-or.github.io/pulp/)
-- [Pandas Documentation](https://pandas.pydata.org/docs/)
-- [Matplotlib Documentation](https://matplotlib.org/stable/contents.html)
-- Lesson 4 and Lesson 5 course materials (parameters, sensitivity, validation)
+- **GitHub repository**: your completed notebook, in a repository that opens from the link you submit
+- **README in the repository**: your name and a one-line description of your topic
+- **Submission**: submit the GitHub repository link through the course submission system
 
+<!-- END SUBMISSION -->
 
+## Before you submit
+
+- No `TODO` is left in your answers or in the code.
+- **Runtime > Restart session and run all** finishes with no red errors.
+- The numbers in your writing match your results.
+- You've proofread it, and a manager who wasn't in this class could follow it.
+
+## If you need help
+
+Look back at **Lessons 4 and 5**, and then post your question in the class discussion or email me. Tell me which step you're on and what you've tried.
