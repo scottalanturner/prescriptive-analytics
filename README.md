@@ -90,7 +90,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 5: Validation and Sensitivity Analysis](./Lesson05/)
+### [Lesson 5: Sensitivity, Validation, and the Manager's Smell Test](./Lesson05/)
 
 **Overview**: This lesson focuses on validating optimization solutions and understanding their sensitivity to assumptions and parameters.
 
