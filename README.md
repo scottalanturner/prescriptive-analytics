@@ -42,7 +42,7 @@ Prescriptive analytics is a tool to support decision-making, not replace it. Thr
 
 ---
 
-### [Lesson 2: Modeling Fundamentals](./Lesson02/)
+### [Lesson 2: Decision Framing and Business Reality](./Lesson02/)
 
 **Overview**: This lesson covers the fundamental distinctions and concepts needed to build effective prescriptive models.
 
